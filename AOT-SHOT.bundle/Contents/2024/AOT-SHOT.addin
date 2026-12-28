@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>AOT-SHOT</Name>
+    <Assembly>AotShotHub.dll</Assembly>
+    <AddInId>8E4F9B52-1C3D-4A7E-B265-9D3E7F1A2026</AddInId>
+    <FullClassName>AotShotHub.App</FullClassName>
+    <VendorId>AOTS</VendorId>
+    <VendorDescription>AOT-SHOT - Drainage, Fire Protection, Gas, Drafting, and Live Clash Detection</VendorDescription>
+  </AddIn>
+</RevitAddIns>

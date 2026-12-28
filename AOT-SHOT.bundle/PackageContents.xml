@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0"
+                    AutodeskProduct="Revit"
+                    ProductType="Application"
+                    Name="AOT-SHOT"
+                    Description="AOT-SHOT: Drainage &amp; Rain, Fire Hydraulics, Gas Sizing, MEP Drafting Tools, Print Manager, Annotate, and Live Clash Detection for Revit 2024, 2025, and 2026."
+                    AppVersion="3.0.0"
+                    ProductCode="{C8F12B44-7A2E-4D1C-9B55-3E8A4B102025}"
+                    UpgradeCode="{D9E23C55-8B3F-4E2D-AC66-4F9B5C202026}">
+  <CompanyDetails Name="AOT-SHOT" />
+  <Components Description="Revit 2024">
+    <RuntimeRequirements OS="Win64" Platform="Revit" SeriesMin="R2024" SeriesMax="R2024" />
+    <ComponentEntry AppName="AotShot" ModuleName="./Contents/2024/AOT-SHOT.addin" />
+  </Components>
+  <Components Description="Revit 2025">
+    <RuntimeRequirements OS="Win64" Platform="Revit" SeriesMin="R2025" SeriesMax="R2025" />
+    <ComponentEntry AppName="AotShot" ModuleName="./Contents/2025/AOT-SHOT.addin" />
+  </Components>
+  <Components Description="Revit 2026">
+    <RuntimeRequirements OS="Win64" Platform="Revit" SeriesMin="R2026" SeriesMax="R2026" />
+    <ComponentEntry AppName="AotShot" ModuleName="./Contents/2026/AOT-SHOT.addin" />
+  </Components>
+</ApplicationPackage>
